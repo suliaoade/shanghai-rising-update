@@ -1,8 +1,8 @@
 {
-  "version": "7.26",
-  "stamp": "20261214M",
-  "url": "https://aka.doubaocdn.com/s/dlrOR0HOnx",
-  "size": 155361186,
-  "sha256": "8657c5f3f80cfa1c45d75e1064b09d38bc2e54c200bebdb6305e83817ddff5dc",
-  "notes": "v7.26：①行商「返回」= 收摊回家——以前点返回只关页，摊子还开着，第二趟进来还得先点一次收摊；现在返回、Esc 都顺手把这一趟结掉（同一套结算，含 1 个行动点），已收摊的不重复结算；②每时段行动点 2→3，一月满点 6→9，手上剩点数也够开一整趟跑货；③新增 tests/ResaleClose 回归（没出摊只关页 / 摊开着只结算一次 / 已收摊不重结），18 项回归全绿；④Smoke 60 个月净资产 81.7 万 / C 级不变。"
+  "version": "7.28",
+  "stamp": "20261214P",
+  "url": "https://aka.doubaocdn.com/s/ioHe749EIi",
+  "size": 155372676,
+  "sha256": "c627d510d46718d35bf9f0a861436aa067d59a9cd0073d218d1024eaab6bcf01",
+  "notes": "v7.28：①修「更新完弹 Windows Script Host 报错、每次开都弹」——不再写 .bat/.vbs 交给 wscript，改成把 exe 复制到临时目录、由替身进程自己等老进程退出、解包、覆盖、拉起，开机还清 oude 遗留脚本，同一版试两次失败就转手动下载；②修「满级仓库莫名降 Lv3」——月租先划存款、再记欠租宽限，连欠两月才降一级，付清清欠账；③新增 UpdHelper / RentSoft 两项回归，23 项全绿，Smoke 60 个月净资产 81.7 万 / C 级不变。"
 }
