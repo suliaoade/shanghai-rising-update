@@ -1,8 +1,8 @@
 {
-  "version": "7.53",
-  "stamp": "20261225A",
-  "url": "https://aka.doubaocdn.com/s/RvYhfGdQmE",
-  "size": 276216556,
-  "sha256": "f493e7326be07efb71421fe6fe4baae9d1dd15dee1282f954b9c249b8f113635",
-  "notes": "v7.53 九语全绿与月结钩子：一、人生大事与慈善事件的 188 条文案补齐日、韩、法、俄、越、印地、繁体七语，九语各 5248 键全覆盖，LocCover 由红 7 转全绿。二、月结单「下月」一行点名下月头两件待弹事件（排着 9 件：弄堂口的邮票摊、网吧后门），合上账本前留一个想知道的事。三、事件选择后当月账页补一行「因为你选了「…」」，金额记「—」，每月最多三行，让因果留痕。四、更新器十六句失败原因（下载打不开、校验不过、装不进去要管理员等）补齐九语，封面页提示整句同语种；尺寸不符那条原来拼好数字再翻、永远翻不出，改成先翻模板再填数。五、新增测试 MileLang（长语种事件卡溢出实测，ru/hi 最高高比 1.00 无溢出）与 Shot753（月结回响与下月看点实拍）。存档兼容 7.4x/7.5x。"
+  "version": "7.54",
+  "stamp": "20261226A",
+  "url": "https://aka.doubaocdn.com/s/44RM76D82b",
+  "size": 277007373,
+  "sha256": "bc9cd28a028f9c547f223227d4b67ee164894538984c887361e6b167b4b66e6b",
+  "notes": "v7.54 现金流口径统一与账面补全：一、修一个真 Bug——月结单扣了「舅舅的利息」，但账本右页与顾问页都不扣，同一件事三个地方三个数。现在 GameState.monthly_cashflow_lines() 是唯一算式（工资＋存款利息＋房租−月供＋投资月进−每月账单−舅舅债息−放贷人利息），账本、顾问、月结单三处同源；房租按实际招租（occupancy×fit_bonus×0.9）而非满租理论值，CoachService 里自己拼的第二份口径删除，LedgerPanel.month_pay_guess() 随之成死函数一并删。二、账本右页原来只有一行「月现金流」、下面半页空纸：补上「本月入出／本月净额／进—出」，八条逐笔明细挂 tooltip，净资产大字不再被明细顶住（实拍验收）。三、报纸头版「本期导读」max_lines_visible=1 却无超长处理、实拍断在半个字中间，补 OVERRUN_TRIM_ELLIPSIS。四、词库新增 6 条九语（投资月进／每月账单／舅舅的债利息／放贷人利息／进项合计／出项合计），5254 键。五、新增测试 Balance._check_cashflow（造满状态月份 7 行明细，断言加总＝算式、手算对得上、FLOW_LABEL 覆盖全类别、顾问与 GameState 同值、债清后无债息）与 Shot754 巡检实拍 10 张。回归 Balance/LedgerArith/CoachFlow/GuideFlow/LocCover/CardAudit/EventAudit/PanelSweep/LongRun/UiAudit/ResAudit/PositiveAudit/SideGate/Milestones 全绿，导出发版日志 0 告警。存档兼容 7.4x/7.5x。"
 }
