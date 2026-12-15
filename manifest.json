@@ -1,8 +1,8 @@
 {
-  "version": "7.59",
-  "stamp": "20261231A",
-  "url": "https://aka.doubaocdn.com/s/p2tPPew4Fp",
-  "size": 277213825,
-  "sha256": "1a61c6af29d7c21928167214ab0fbfd483e51e305ecf0f37e482ab67772f6d08",
-  "notes": "v7.59 给生意系统配图：理财·「生意」六门摊子（烟纸店 / 货运档口 / 小饭馆 / 网吧 / 洗车行 / 录像厅）各配一张像素插画，左栏列出图文卡，右栏「我手上」配缩略图。原来只有三列字、烟纸店和录像厅数值只差几百块，选哪个全靠猜。顺带修：生意页改成图文卡后「名称/盘下价/月进」表头错位，改为生意页隐藏、债券页照旧；左栏加「可滚 · 共 6 门」提示；「第 1 步」提示俄文被裁，九语一起改短；生意页底部俄文说明里的字面百分号被误转义显示成 90%%，按「哪句走格式化」分别处理。回归 LocCover/LocFmt/PanelSweep/Balance/MarketFlow/LedgerArith/NetWorthGuard/CardAudit/EventAudit/SettleView/NewsFlow/AdJump/Street/ResaleGuide/TradeGuard/CashGuard/SaveCompat/SkipGuard/LoanClarity/Soak/Flow 全绿。存档兼容 7.4x/7.5x/7.56/7.57/7.58。"
+  "version": "7.60",
+  "stamp": "20270102A",
+  "url": "https://aka.doubaocdn.com/s/fU9CfaMo7w",
+  "size": 277228459,
+  "sha256": "fe35cd0707ccd906d166e80dfbcac8b907303c95b71fe0bbabd55ccd1fcd75f9",
+  "notes": "v7.60 生意能做深了：每门生意最多三级（摊子→扩店面→做成连锁），月进 ×1.75 / ×2.60，坏月概率降到 0.70 / 0.50，升级价 45% / 70%——扩店回本 21/29 个月，比拿同样的钱再开一家（36 个月）更划算；满级后按钮收成「退出」，不留按不动的灰键。生意有起伏了：每门每月 9% 概率遇上房东涨租、隔壁抢客、老街坊包场、伙计学手艺、网红探店、城管来查，口碑夹在 0.70–1.55，月结记一条「经营起伏」，月进悬停和扩店键报价都把这层乘进去。顶栏「每月进账」悬停拆成生意/债息/放贷收息三笔，并说明房租工资月供不在这行。新增生意成就四条（摊主/三头六臂/做成连锁/月进过万），成就总数 107。生意页货架顶会算「手上现金够扩哪几门、最便宜多少钱起」。修两处：扩店键在中/俄文下被裁字（clip_text 最小宽 0 的老坑）；街面随机事件打断跑货回合导致引导误报。回归 Balance/CardAudit/PanelSweep/EventAudit/LedgerArith/SettleView/NewsFlow/AdJump/Street/ResaleGuide/TradeGuard/CashGuard/NetWorthGuard/SaveCompat/MarketFlow/SkipGuard/LoanClarity/Soak/Flow/InvestFlow/InvestView/LocCover/LocFmt/CheckAll/SteamReady/UiAudit/ClippingFlow/ResAudit/Milestones/UpdCheck/UpdFlow 全绿。存档兼容 7.4x/7.5x/7.56–7.59，旧档已买的生意按 1 级、口碑 1.0 计，可继续往上扩。"
 }
