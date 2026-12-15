@@ -4,7 +4,5 @@
   "url": "https://aka.doubaocdn.com/s/BoAfiI5E6f",
   "size": 277029333,
   "sha256": "1b00ffb2a2ba4130e1309e1d38adfee0c8666b98fa2ef30192f187919cad7ba7",
-  "notes": "v7.57 报纸能一脚踩到摊子上：分类广告里【收货】【求购】两条后面多了个红色 › ，点一下报纸自己合上、人已经站在那条街的摊子前（没出门算第一站，出门了算挪一站，照扣站数；已经在那条街只回一句『当前站』，不扣站不动钱）。读报→出门→跑货这条钩子接上了。另：手把手那层的『先不用教』改成两下——第一下只把字换成『真不用教？』，四秒不点自己退回，第二下才真收；手快连点两下不算（间隔不到0.42秒），防新手第一屏顺手点掉。词条 +5×8 语（总5309）。新增 tests/AdJump.gd 并扩 SkipGuard；回归 Balance/CardAudit/PanelSweep/Street/ResaleGuide/ResaleCost/TradeGuard/LocalArb/CashGuard/NetWorthGuard/SaveCompat/MarketFlow/NewsFlow/NewsLink/AdJump/SkipGuard/LocCover/LocFmt 全绿，导出 0 告警。存档兼容 7.4x/7.5x/7.56。",
-  "headline": "报纸上的广告现在能点了",
-  "highlights": ["分类广告点一下就搬去那条街，读报直接接上行商","『先不用教』要点两下，防新手顺手关掉引导","修四处行商界面口径不一（已在 7.56 一并解决）"]
+  "notes": "v7.57 报纸能一脚踩到摊子上：分类广告里【收货】【求购】两条后面多了个红色 › ，点一下报纸自己合上、人已经站在那条街的摊子前（没出门算第一站，出门了算挪一站，照扣站数；已经在那条街只回一句『当前站』，不扣站不动钱）。读报→出门→跑货这条钩子接上了。另：手把手那层的『先不用教』改成两下——第一下只把字换成『真不用教？』，四秒不点自己退回，第二下才真收；手快连点两下不算（间隔不到0.42秒），防新手第一屏顺手点掉。词条 +5×8 语（总5309）。新增 tests/AdJump.gd 并扩 SkipGuard；回归 Balance/CardAudit/PanelSweep/Street/ResaleGuide/ResaleCost/TradeGuard/LocalArb/CashGuard/NetWorthGuard/SaveCompat/MarketFlow/NewsFlow/NewsLink/AdJump/SkipGuard/LocCover/LocFmt 全绿，导出 0 告警。存档兼容 7.4x/7.5x/7.56。"
 }
