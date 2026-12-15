@@ -1,8 +1,8 @@
 {
-  "version": "7.58",
-  "stamp": "20261230A",
-  "url": "https://aka.doubaocdn.com/s/vhapy7icVc",
-  "size": 277029418,
-  "sha256": "4800f1b86b80771d215e250d39976580483001fe535b9cbac7c14e17a3aa09df",
-  "notes": "v7.58 修掉「借五万，当场欠十三万」：事件里借钱/还钱原来按 debt = 本金 ×（1+8%×当前月份）重算，等于让新借的钱从第 1 个月补息——第 21 个月报纸专访借 5 万立刻变成欠 15 万（v7.46 修月结时漏掉的第二处）。改成本金与欠款同加同减、利息只由月结按 8% 加一次。另：《报纸专访》《老同学聚会》两条成年剧情加 min_age 18，小学生档不再被塞进办公室和十年同学会。新增 tests/Soak.gd 长期推演：四种出身各盲走 60 个月，随机买卖与选项，每月核对现金/欠款/净资产口径与资产清单合计，每 12 个月存读复核；正是它先把上面那个 Bug 揪出来的（修前小学生档净资产 -22.9 万，修后 +2.2 万；小店商人 -13.0 万 → +33.3 万）。扩 LoanClarity 第五组断言。回归 Balance/CardAudit/PanelSweep/EventAudit/LedgerArith/SettleView/NewsFlow/AdJump/Street/ResaleGuide/TradeGuard/CashGuard/NetWorthGuard/SaveCompat/MarketFlow/SkipGuard/LoanClarity/Soak 全绿，事件密度 76 条/36月无空月无重复，导出 0 告警。存档兼容 7.4x/7.5x/7.56/7.57。"
+  "version": "7.59",
+  "stamp": "20261231A",
+  "url": "https://aka.doubaocdn.com/s/p2tPPew4Fp",
+  "size": 277213825,
+  "sha256": "1a61c6af29d7c21928167214ab0fbfd483e51e305ecf0f37e482ab67772f6d08",
+  "notes": "v7.59 给生意系统配图：理财·「生意」六门摊子（烟纸店 / 货运档口 / 小饭馆 / 网吧 / 洗车行 / 录像厅）各配一张像素插画，左栏列出图文卡，右栏「我手上」配缩略图。原来只有三列字、烟纸店和录像厅数值只差几百块，选哪个全靠猜。顺带修：生意页改成图文卡后「名称/盘下价/月进」表头错位，改为生意页隐藏、债券页照旧；左栏加「可滚 · 共 6 门」提示；「第 1 步」提示俄文被裁，九语一起改短；生意页底部俄文说明里的字面百分号被误转义显示成 90%%，按「哪句走格式化」分别处理。回归 LocCover/LocFmt/PanelSweep/Balance/MarketFlow/LedgerArith/NetWorthGuard/CardAudit/EventAudit/SettleView/NewsFlow/AdJump/Street/ResaleGuide/TradeGuard/CashGuard/SaveCompat/SkipGuard/LoanClarity/Soak/Flow 全绿。存档兼容 7.4x/7.5x/7.56/7.57/7.58。"
 }
