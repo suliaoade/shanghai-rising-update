@@ -1,8 +1,8 @@
 {
-  "version": "8.05",
-  "stamp": "20261217W",
-  "url": "https://aka.doubaocdn.com/s/737Kvc1jea",
-  "size": 409273126,
-  "sha256": "90dd4b21816ee7e20c26ca61da3087f2c06e5128da6bd4e153834b540a0a34aa",
-  "notes": "v8.05：给「两处真心」补上第四天。只在真的做了取舍之后的下一个月开门，四个月内没触发就错过；写的是他把自己关在房里好几天，饭端进来搁凉、结皮、又端出去，水杯满着一口没动，门外敲过三回也只应一声，白天黑夜分不清，一醒就是那晚她站起来、把凳子推回去的样子——悔的不是她说了什么，是自己为什么没早一点开口。名字按当期被放下的那位填，不按名册顺序猜。事件先扣健康 3、压力 +6；四条路都没有花钱的那条：开门吃那碗饭、谁也不见接着躺、半夜打电话响一声就挂、把她的东西收进柜底（立下多年后清房的那盒旧物的来处）。九语齐；回归 Smoke / LocCover / LocFmt / Flow / SideGate / EventTreeAudit / ResAudit / CardAudit / EventAudit / LifeFlow / NewsFlow / MilestoneFlow / CharityEv / SaveCompat / FpCheck / RivalFlow 全绿。解压覆盖旧目录，存档与进度保留。"
+  "version": "8.06",
+  "stamp": "20261217X",
+  "url": "https://aka.doubaocdn.com/s/lLNhwKuUVo",
+  "size": 408539909,
+  "sha256": "c449c760dee14c28d5e37b7f14ba6e0d189c90c65e0ff77444e96a744dedfec1",
+  "notes": "v8.06：舅舅的账。借过舅舅八千块的人（初中生／大学生／工厂职工／百货服务员／公交车司机五档），第七个月起舅舅自己上门——他不催，是舅妈问了一句这钱什么日子回来，他答不出来。三条路：连本带利一次还清（他撕了借条，利钱照收）、先还一半年底清、说今年腾不出手。拖过去不是就过去了：两个月后母亲打电话来，说舅舅在客厅坐了一下午、舅妈在厨房哭；再拖两个月，舅舅拉着母亲站到弄堂口，让邻居一扇窗一扇窗地推开看。还钱走账本同一套先息后本，一次结清清零；手头的钱不够，选项根本点不动，不会扣半笔而债还挂着。只看本金不看计息总额，还过本金就不上门。九语齐；回归 Smoke / LocCover / LocFmt / Flow / SideGate / EventTreeAudit / ResAudit / CardAudit / EventAudit / LifeFlow / NewsFlow / MilestoneFlow / CharityEv / SaveCompat / FpCheck / DebtFlow 全绿。解压覆盖旧目录，存档与进度保留。"
 }
