@@ -1,8 +1,8 @@
 {
- "version": "8.12",
- "stamp": "20261218E",
- "url": "https://aka.doubaocdn.com/s/0VnSaH0JoI",
- "size": 404210172,
- "sha256": "839f5b64eaeb5d704236559d7e8d53e703506c8d4bf251e33b88b8bd6db37c9b",
- "notes": "v8.12：女性陪伴三档按人差异化——前两档仍是顺路、小聚的现实花费，高档一档改为按人设的一次性大礼（孟瑶金饰/林娜出国游/苏婷皮包/沈星钻戒/白露烟花秀/顾晚高档衣裳），价码与好感分量各自标定；新增四条成就（一个小目标/高处不胜寒/沪上第一深情/三足鼎立）。本版新名目与成就名、描述已补八语；guide 词典少量越/印短词受翻译通道额度限制暂以英文兜底。未改既有数值/事件/存档规则；存档兼容。回归 Smoke/LocCover/LocFmt/Flow/SideGate/EventTreeAudit/ResAudit/CardAudit/EventAudit/LifeFlow/NewsFlow/MilestoneFlow/CharityEv/SaveCompat/FpCheck 全绿。解压覆盖旧目录，存档与进度保留。"
+ "version": "8.13",
+ "stamp": "20261218F",
+ "url": "https://aka.doubaocdn.com/s/3urpDba5H3",
+ "size": 434722955,
+ "sha256": "84d9b7f5fee9db105bfcc36089fc84ab1f5e7a2bc43a07fa633522a39e34c03a",
+ "notes": "v8.13：结局「身边的人」只列见过面、已进册的角色，未打过照面的隐藏角色（放贷人、周德明等）不再混入；独资立项回执写明自有投入、开发贷与手头现金余额（另留 10 万周转）；修复行商一键出货后货架框宽随内容抖动的问题，三站跑完提示改成生活化措辞；新文案已补八语。未改既有数值/事件/存档规则；存档兼容。回归 Smoke/LocCover/LocFmt/Flow/EventTreeAudit/CardAudit/EventAudit/LifeFlow/NewsFlow/MilestoneFlow/CharityEv/SaveCompat/FpCheck/EndingRival/DevCost/LocalArb/ContactsSync 全绿。解压覆盖旧目录，存档与进度保留。"
 }
