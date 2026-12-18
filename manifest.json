@@ -1,8 +1,8 @@
 {
- "version": "8.10",
- "stamp": "20261218C",
- "url": "https://aka.doubaocdn.com/s/Y5IAMf7pWA",
- "size": 403375917,
- "sha256": "59fe49a50d599b59be4eaef1caac2cdb097557916ebc8e8c9c7229d91d5e95e9",
- "notes": "v8.10：多语言正文词典收口。guide 层繁中/法/日/韩/俄缺口逐条补齐并校验占位符与 %s/%d 数量一致，无空值裸串；繁中本地简转繁，法日韩专名逐条复核；修复韩语三条事件对白夹带中文专名（老周/春运/银广夏）。越南语、印地语余少量长句受免费翻译通道当日额度限制，暂以英文对照兜底，下版补齐。未改数值/事件/存档；存档兼容。回归 Smoke/Flow/LocCover/LocFmt/SaveCompat/FpCheck/SideGate/EventTreeAudit/ResAudit/CardAudit/EventAudit/LifeFlow/NewsFlow/MilestoneFlow/CharityEv 全绿。解压覆盖旧目录，存档与进度保留。"
+ "version": "8.11",
+ "stamp": "20261218D",
+ "url": "https://aka.doubaocdn.com/s/2slAmvE7AU",
+ "size": 403445033,
+ "sha256": "63a1301990e1998c751caa6ff83582c635cb11db542431e356fbe586970b5509",
+ "notes": "v8.11：补齐白月光兜底头像。人脉册与事件卡按本局抽到的女孩换立绘，此前注册表缺兜底记录，未绑定具体女孩时头像位留白；本版补一张通用少女立绘（192×256，与四张白月光同档像素半动漫风）并完成导入，兜底位不再留空框。繁中/法/日/韩/俄词典已收口；越南语 3 条、印地语 265 条受免费翻译通道当日额度限制，暂以英文对照兜底，额度恢复后补齐，机翻整体可用。未改数值/事件/存档；存档兼容。回归 Smoke/LocCover/LocFmt/Flow/SideGate/EventTreeAudit/ResAudit/CardAudit/EventAudit/LifeFlow/NewsFlow/MilestoneFlow/CharityEv/SaveCompat/FpCheck 全绿。解压覆盖旧目录，存档与进度保留。"
 }
