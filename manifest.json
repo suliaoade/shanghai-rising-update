@@ -1,8 +1,8 @@
 {
- "version": "8.11",
- "stamp": "20261218D",
- "url": "https://aka.doubaocdn.com/s/2slAmvE7AU",
- "size": 403445033,
- "sha256": "63a1301990e1998c751caa6ff83582c635cb11db542431e356fbe586970b5509",
- "notes": "v8.11：补齐白月光兜底头像。人脉册与事件卡按本局抽到的女孩换立绘，此前注册表缺兜底记录，未绑定具体女孩时头像位留白；本版补一张通用少女立绘（192×256，与四张白月光同档像素半动漫风）并完成导入，兜底位不再留空框。繁中/法/日/韩/俄词典已收口；越南语 3 条、印地语 265 条受免费翻译通道当日额度限制，暂以英文对照兜底，额度恢复后补齐，机翻整体可用。未改数值/事件/存档；存档兼容。回归 Smoke/LocCover/LocFmt/Flow/SideGate/EventTreeAudit/ResAudit/CardAudit/EventAudit/LifeFlow/NewsFlow/MilestoneFlow/CharityEv/SaveCompat/FpCheck 全绿。解压覆盖旧目录，存档与进度保留。"
+ "version": "8.12",
+ "stamp": "20261218E",
+ "url": "https://aka.doubaocdn.com/s/0VnSaH0JoI",
+ "size": 404210172,
+ "sha256": "839f5b64eaeb5d704236559d7e8d53e703506c8d4bf251e33b88b8bd6db37c9b",
+ "notes": "v8.12：女性陪伴三档按人差异化——前两档仍是顺路、小聚的现实花费，高档一档改为按人设的一次性大礼（孟瑶金饰/林娜出国游/苏婷皮包/沈星钻戒/白露烟花秀/顾晚高档衣裳），价码与好感分量各自标定；新增四条成就（一个小目标/高处不胜寒/沪上第一深情/三足鼎立）。本版新名目与成就名、描述已补八语；guide 词典少量越/印短词受翻译通道额度限制暂以英文兜底。未改既有数值/事件/存档规则；存档兼容。回归 Smoke/LocCover/LocFmt/Flow/SideGate/EventTreeAudit/ResAudit/CardAudit/EventAudit/LifeFlow/NewsFlow/MilestoneFlow/CharityEv/SaveCompat/FpCheck 全绿。解压覆盖旧目录，存档与进度保留。"
 }
