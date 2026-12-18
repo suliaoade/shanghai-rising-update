@@ -1,8 +1,8 @@
 {
-  "version": "8.06",
-  "stamp": "20261217X",
-  "url": "https://aka.doubaocdn.com/s/qz0T6k2dpc",
-  "size": 408541201,
-  "sha256": "a193618afb237f931925f97310da3ea6b84056f1a5ab3c9492ddeee9137df14e",
-  "notes": "v8.06：舅舅的账。借过舅舅八千块的人（初中生／大学生／工厂职工／百货服务员／公交车司机五档），第七个月起舅舅自己上门——他不催，是舅妈问了一句这钱什么日子回来，他答不出来。三条路：连本带利一次还清（他撕了借条，利钱照收）、先还一半年底清、说今年腾不出手。拖过去不是就过去了：两个月后母亲打电话来，说舅舅在客厅坐了一下午、舅妈在厨房哭；再拖两个月，舅舅拉着母亲站到弄堂口，让邻居一扇窗一扇窗地推开看。第三段当面翻脸说「这钱当初是他硬塞给你的」，解锁隐藏成就「六亲不认」。还钱走账本同一套先息后本，一次结清清零；手头的钱不够，选项根本点不动，不会扣半笔而债还挂着。只看本金不看计息总额，还过本金就不上门。九语齐；回归 Smoke / LocCover / LocFmt / Flow / SideGate / EventTreeAudit / ResAudit / CardAudit / EventAudit / LifeFlow / NewsFlow / MilestoneFlow / CharityEv / SaveCompat / FpCheck / DebtFlow 全绿。解压覆盖旧目录，存档与进度保留。"
+ "version": "8.10",
+ "stamp": "20261218C",
+ "url": "https://aka.doubaocdn.com/s/Y5IAMf7pWA",
+ "size": 403375917,
+ "sha256": "59fe49a50d599b59be4eaef1caac2cdb097557916ebc8e8c9c7229d91d5e95e9",
+ "notes": "v8.10：多语言正文词典收口。guide 层繁中/法/日/韩/俄缺口逐条补齐并校验占位符与 %s/%d 数量一致，无空值裸串；繁中本地简转繁，法日韩专名逐条复核；修复韩语三条事件对白夹带中文专名（老周/春运/银广夏）。越南语、印地语余少量长句受免费翻译通道当日额度限制，暂以英文对照兜底，下版补齐。未改数值/事件/存档；存档兼容。回归 Smoke/Flow/LocCover/LocFmt/SaveCompat/FpCheck/SideGate/EventTreeAudit/ResAudit/CardAudit/EventAudit/LifeFlow/NewsFlow/MilestoneFlow/CharityEv 全绿。解压覆盖旧目录，存档与进度保留。"
 }
