@@ -1,8 +1,8 @@
 {
- "version": "8.49",
- "stamp": "20261220T12",
- "url": "https://aka.doubaocdn.com/s/uWNNUJEcIY",
- "size": 414473611,
- "sha256": "a6935cea75f11a7633299dd9142c2f68e75fcb5b61460a9c9722fa244ef3f1e5",
- "notes": "v8.49：理财·产业页点公司行「经营」后，董事会功能界面紧跟这家公司就地展开并自动滚入右栏视口，不再钉到持仓列表顶部需要往上翻；收起、退出、四种人事/战略动作与既有数值口径未动，老档照常进。回归 Smoke/LocCover/LocFmt/Flow/SideGate/EventTreeAudit/ResAudit/CardAudit/EventAudit/LifeFlow/NewsFlow/MilestoneFlow/CharityEv/SaveCompat/FpCheck 全绿，指纹 SR849-E5E435。解压覆盖旧目录，存档与进度保留。"
+ "version": "8.50",
+ "stamp": "20261220T13",
+ "url": "https://aka.doubaocdn.com/s/9GJv2uAPNz",
+ "size": 414485954,
+ "sha256": "add048b1e22f5d41b49d7f5ff0311dbe430377d4596b80d7c4fef08c92e90b3c",
+ "notes": "v8.50：关于页作者形象由原先偏黑猩猩的画像改为清秀可爱的拟人猴子形象——浅暖棕短毛、窄吻、圆耳、大眼，保留海蓝鸭舌帽、热带印花沙滩衬衫、白背心与领口小墨镜；仅替换作者形象素材，玩法与数值口径未动，老档照常进。回归 Smoke/LocCover/LocFmt/Flow/SideGate/EventTreeAudit/ResAudit/CardAudit/EventAudit/LifeFlow/NewsFlow/MilestoneFlow/CharityEv/SaveCompat/FpCheck 全绿，指纹 SR850-2420D8。解压覆盖旧目录，存档与进度保留。"
 }
