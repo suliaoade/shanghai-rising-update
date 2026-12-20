@@ -1,8 +1,8 @@
 {
- "version": "8.41",
- "stamp": "20261220T4",
- "url": "https://aka.doubaocdn.com/s/UsFFjR9qUv",
- "size": 415217204,
- "sha256": "5473171a064f732ff3e15a62963cd9f93db5bf2ea7b7f5f12e46dfe3edd55760",
- "notes": "v8.41：修复新手引导期间主菜单与九课便条相交的更新/设置/返回登录几项点不到的问题——开菜单时让出便条点击、弹层置顶优先接收，全屏挡板留在菜单之下不再压住按钮；登录（封面）界面恢复常驻「更新」按钮，可手动问一次更新服务器，有新版在后台下载、下好再点这里重启，已是最新直接提示，Steam 版仍由 Steam 自己更新。未改既有数值/事件/存档规则；存档兼容。回归 Smoke/LocCover/LocFmt/Flow/SideGate/EventTreeAudit/ResAudit/CardAudit/EventAudit/LifeFlow/NewsFlow/MilestoneFlow/CharityEv/SaveCompat/FpCheck 全绿，指纹 SR841-75FFFC。解压覆盖旧目录，存档与进度保留。"
+ "version": "8.42",
+ "stamp": "20261220T5",
+ "url": "https://aka.doubaocdn.com/s/V9AHWRL8AW",
+ "size": 415217281,
+ "sha256": "777632ac3f0aa424d582e124655f7a2af24d92688f0b5f978e4316cca87de469",
+ "notes": "v8.42：行商商品列表整体收窄——单行商品高度压薄、毛利率横条由 6px 收到 3px，行内边距与行距收紧，货名/进价出价字号微调，同屏不滚动可多看几行；信息一条不删，差价比例定长口径不变（绿赚/红亏/灰平）。未改既有数值/事件/成交规则/存档边界；存档兼容。回归 Smoke/LocCover/LocFmt/Flow/SideGate/EventTreeAudit/ResAudit/CardAudit/EventAudit/LifeFlow/NewsFlow/MilestoneFlow/CharityEv/SaveCompat/FpCheck 全绿，指纹 SR842-8EDADC。解压覆盖旧目录，存档与进度保留。"
 }
