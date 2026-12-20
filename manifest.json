@@ -1,8 +1,8 @@
 {
- "version": "8.44",
- "stamp": "20261220T7",
- "url": "https://aka.doubaocdn.com/s/kPqFnUvU8R",
- "size": 415216203,
- "sha256": "D57E9562D3346C625BECC4D47BB5E8F53BA27116EDF9ED4B4E506D78A4A50B27",
- "notes": "v8.44：移除行商街头「碰运气」随机赌事件入口；主界面右栏新增「碰运气·最赚」卡，按手头情况直接跳到利益最大的一路（跑货/看房/股票/理财等），说明注明这不是随机赌一把。交易底层事件口径保留；未改既有数值/成交规则/存档边界，存档兼容。回归 Smoke/LocCover/LocFmt/Flow/Street/SideGate/EventTreeAudit/CardAudit/EventAudit/LifeFlow/NewsFlow/MilestoneFlow/CharityEv/SaveCompat/FpCheck 全绿，指纹 SR844-93F264。解压覆盖旧目录，存档与进度保留。"
+ "version": "8.46",
+ "stamp": "20261220T9",
+ "url": "https://aka.doubaocdn.com/s/OHxpVCyVyx",
+ "size": 414469241,
+ "sha256": "320377738551ca0018c84b9f779cf95e83bc11f6fd9d0fa80adfb189b215aa47",
+ "notes": "v8.46：行商与全局体力口径收口为每段 2 点——上旬/中旬/下旬每段只有 2 点体力，行商一趟完成一次采购、一次出货后即收摊回家；面板规则说明、新手引导与八语多语文案同步对齐，不再出现体力与行动点数两套口径并存；跨市场往返保留（一趟最多 3 站，公交司机出身 +1 站），低买高卖套利口径不变。未改既有成交规则/存档边界，存档兼容。回归 Smoke/LocCover/LocFmt/Flow/SideGate/EventTreeAudit/ResAudit/CardAudit/EventAudit/LifeFlow/NewsFlow/MilestoneFlow/CharityEv/SaveCompat/FpCheck 全绿，指纹 SR846-E9ABD4。解压覆盖旧目录，存档与进度保留。"
 }
