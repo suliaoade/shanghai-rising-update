@@ -1,8 +1,8 @@
 {
- "version": "8.46",
- "stamp": "20261220T9",
- "url": "https://aka.doubaocdn.com/s/OHxpVCyVyx",
- "size": 414469241,
- "sha256": "320377738551ca0018c84b9f779cf95e83bc11f6fd9d0fa80adfb189b215aa47",
- "notes": "v8.46：行商与全局体力口径收口为每段 2 点——上旬/中旬/下旬每段只有 2 点体力，行商一趟完成一次采购、一次出货后即收摊回家；面板规则说明、新手引导与八语多语文案同步对齐，不再出现体力与行动点数两套口径并存；跨市场往返保留（一趟最多 3 站，公交司机出身 +1 站），低买高卖套利口径不变。未改既有成交规则/存档边界，存档兼容。回归 Smoke/LocCover/LocFmt/Flow/SideGate/EventTreeAudit/ResAudit/CardAudit/EventAudit/LifeFlow/NewsFlow/MilestoneFlow/CharityEv/SaveCompat/FpCheck 全绿，指纹 SR846-E9ABD4。解压覆盖旧目录，存档与进度保留。"
+ "version": "8.47",
+ "stamp": "20261220T10",
+ "url": "https://aka.doubaocdn.com/s/sMtTrBUKLO",
+ "size": 414470860,
+ "sha256": "b0db17763a0b7be443cd16e8c38092e570ffed328b5ce798d8a0ae7cfc7f1610",
+ "notes": "v8.47：资产总览与经营汇总里每一项资产行末都加快捷入口箭头 ›，点一下直达对应经营面板——房产→看房、证券→营业部、铺面生意→跑货、企业股份与理财→理财面板、存货在建→开发；账本左页房产/铺面/股份/证券各行与资产结构分桶、汇总页资产结构与经营板块均可点。现金存款无独立面板不挂入口。未改既有成交规则/数值/存档边界，存档兼容。回归 LocCover/LocFmt/Smoke/Flow/LifeFlow/NewsFlow/MilestoneFlow/CharityEv/SaveCompat/FpCheck 全绿，指纹 SR847-D78435。解压覆盖旧目录，存档与进度保留。"
 }
