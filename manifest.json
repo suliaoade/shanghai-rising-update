@@ -1,8 +1,8 @@
 {
- "version": "8.40",
- "stamp": "20261220T3",
- "url": "https://aka.doubaocdn.com/s/dLPWjm1B2R",
- "size": 415216025,
- "sha256": "94bdd6502983aff159cbf76417f0d4ad90f9c8d33a71ed50214eef15d4ca617e",
- "notes": "v8.40：情缘与关系类成就弹出提示改为直白可读，解锁当场说清做到了什么；号外头版不再用与本人无关的通用套话，引题优先印本条成就情境，人物类版面名改为「申城人物」，照片槽按阿媚/孟瑶/林娜/苏婷/白月光对应头像裁上半身入版，无对应角色保留街景剪影；补完印地语指南层缺口并修复一处译文夹汉字。未改既有数值/事件/存档规则；存档兼容。回归 Smoke/LocCover/LocFmt/Flow/SideGate/EventTreeAudit/ResAudit/CardAudit/EventAudit/LifeFlow/NewsFlow/MilestoneFlow/CharityEv/SaveCompat/FpCheck/PixelAudit 全绿，指纹 SR840-638A3C。解压覆盖旧目录，存档与进度保留。"
+ "version": "8.41",
+ "stamp": "20261220T4",
+ "url": "https://aka.doubaocdn.com/s/UsFFjR9qUv",
+ "size": 415217204,
+ "sha256": "5473171a064f732ff3e15a62963cd9f93db5bf2ea7b7f5f12e46dfe3edd55760",
+ "notes": "v8.41：修复新手引导期间主菜单与九课便条相交的更新/设置/返回登录几项点不到的问题——开菜单时让出便条点击、弹层置顶优先接收，全屏挡板留在菜单之下不再压住按钮；登录（封面）界面恢复常驻「更新」按钮，可手动问一次更新服务器，有新版在后台下载、下好再点这里重启，已是最新直接提示，Steam 版仍由 Steam 自己更新。未改既有数值/事件/存档规则；存档兼容。回归 Smoke/LocCover/LocFmt/Flow/SideGate/EventTreeAudit/ResAudit/CardAudit/EventAudit/LifeFlow/NewsFlow/MilestoneFlow/CharityEv/SaveCompat/FpCheck 全绿，指纹 SR841-75FFFC。解压覆盖旧目录，存档与进度保留。"
 }
