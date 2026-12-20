@@ -1,8 +1,8 @@
 {
- "version": "8.42",
- "stamp": "20261220T5",
- "url": "https://aka.doubaocdn.com/s/V9AHWRL8AW",
- "size": 415217281,
- "sha256": "777632ac3f0aa424d582e124655f7a2af24d92688f0b5f978e4316cca87de469",
- "notes": "v8.42：行商商品列表整体收窄——单行商品高度压薄、毛利率横条由 6px 收到 3px，行内边距与行距收紧，货名/进价出价字号微调，同屏不滚动可多看几行；信息一条不删，差价比例定长口径不变（绿赚/红亏/灰平）。未改既有数值/事件/成交规则/存档边界；存档兼容。回归 Smoke/LocCover/LocFmt/Flow/SideGate/EventTreeAudit/ResAudit/CardAudit/EventAudit/LifeFlow/NewsFlow/MilestoneFlow/CharityEv/SaveCompat/FpCheck 全绿，指纹 SR842-8EDADC。解压覆盖旧目录，存档与进度保留。"
+ "version": "8.43",
+ "stamp": "20261220T6",
+ "url": "https://aka.doubaocdn.com/s/Rc2z9gsXI8",
+ "size": 415217054,
+ "sha256": "e72e79c732b75aa19fa11c00372ffc20a4bb10447debeef001fa40b06b6301da",
+ "notes": "v8.43：新手期不再两张引导便条同屏叠加——九课进行中常驻的「下一步/顾问提点」框整块让位给九课便条，不再重复说同一件事，隧道金框指路保留；九课走完或被跳过后顾问提点框再回原位。未改既有数值/事件/成交规则/存档边界；存档兼容。回归 Smoke/LocCover/LocFmt/Flow/SideGate/EventTreeAudit/ResAudit/CardAudit/EventAudit/LifeFlow/NewsFlow/MilestoneFlow/CharityEv/SaveCompat/FpCheck 全绿，指纹 SR843-5716AC。解压覆盖旧目录，存档与进度保留。"
 }
