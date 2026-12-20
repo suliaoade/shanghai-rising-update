@@ -1,8 +1,8 @@
 {
- "version": "8.53",
- "stamp": "20261220T21",
- "url": "https://aka.doubaocdn.com/s/mKVRNN6Zho",
- "size": 415504931,
- "sha256": "b6f6dda6d120b0cebc48b2284fcb59bd70c10704e23db4a373cf7559a31c42d0",
- "notes": "v8.53：行商面板视觉收口——商品选中框收细为 1px 淡金描边 + 低透明底，不再粗框压行；右栏补齐 13 件商品像素画图标；比价明细入口与文字进一步弱化；登录界面常驻「检查更新」按钮，可手动查询新版。玩法、数值与存档结构未改动。回归 Smoke/LocCover/LocFmt/Flow/EventTreeAudit/ResAudit/CardAudit/EventAudit/LifeFlow/NewsFlow/MilestoneFlow/CharityEv/SaveCompat/FpCheck 全绿，指纹 SR853-AECC48。解压覆盖旧目录，存档与进度保留。"
+ "version": "8.54",
+ "stamp": "20261220T22",
+ "url": "https://aka.doubaocdn.com/s/rU9PU0hgwU",
+ "size": 414749379,
+ "sha256": "8baae642f9ff65bb16f9b8deaef0a2641be019678c6c7204ac8706bf78a97411",
+ "notes": "v8.54：收货单（倒爷任务）回报上调到比全城最高市价高 28–34%；结识老西门倒爷、新客站黄牛、虬江路修表匠三位倒爷并积累交情，私下可带紧俏货入库，走私车也能走老渠道隐秘出手、不抬风头不触发警察税务警觉。人脉册新增「倒爷」分组。存档结构未改动。回归 Smoke/LocCover/LocFmt/Flow/LifeFlow/NewsFlow/MilestoneFlow/CharityEv/EventTreeAudit/CardAudit/EventAudit/SaveCompat/FpCheck 全绿，指纹 SR854-66DD10。解压覆盖旧目录，存档与进度保留。"
 }
