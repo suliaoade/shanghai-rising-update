@@ -1,8 +1,8 @@
 {
- "version": "8.13",
- "stamp": "20261218F",
- "url": "https://aka.doubaocdn.com/s/3urpDba5H3",
- "size": 434722955,
- "sha256": "84d9b7f5fee9db105bfcc36089fc84ab1f5e7a2bc43a07fa633522a39e34c03a",
- "notes": "v8.13：结局「身边的人」只列见过面、已进册的角色，未打过照面的隐藏角色（放贷人、周德明等）不再混入；独资立项回执写明自有投入、开发贷与手头现金余额（另留 10 万周转）；修复行商一键出货后货架框宽随内容抖动的问题，三站跑完提示改成生活化措辞；新文案已补八语。未改既有数值/事件/存档规则；存档兼容。回归 Smoke/LocCover/LocFmt/Flow/EventTreeAudit/CardAudit/EventAudit/LifeFlow/NewsFlow/MilestoneFlow/CharityEv/SaveCompat/FpCheck/EndingRival/DevCost/LocalArb/ContactsSync 全绿。解压覆盖旧目录，存档与进度保留。"
+ "version": "8.40",
+ "stamp": "20261220T3",
+ "url": "https://aka.doubaocdn.com/s/dLPWjm1B2R",
+ "size": 415216025,
+ "sha256": "94bdd6502983aff159cbf76417f0d4ad90f9c8d33a71ed50214eef15d4ca617e",
+ "notes": "v8.40：情缘与关系类成就弹出提示改为直白可读，解锁当场说清做到了什么；号外头版不再用与本人无关的通用套话，引题优先印本条成就情境，人物类版面名改为「申城人物」，照片槽按阿媚/孟瑶/林娜/苏婷/白月光对应头像裁上半身入版，无对应角色保留街景剪影；补完印地语指南层缺口并修复一处译文夹汉字。未改既有数值/事件/存档规则；存档兼容。回归 Smoke/LocCover/LocFmt/Flow/SideGate/EventTreeAudit/ResAudit/CardAudit/EventAudit/LifeFlow/NewsFlow/MilestoneFlow/CharityEv/SaveCompat/FpCheck/PixelAudit 全绿，指纹 SR840-638A3C。解压覆盖旧目录，存档与进度保留。"
 }
