@@ -1,8 +1,8 @@
 {
- "version": "8.48",
- "stamp": "20261220T11",
- "url": "https://aka.doubaocdn.com/s/bcd1Z7odBi",
- "size": 414473427,
- "sha256": "44314cd7cd25c4d1844f158e9e6550ae04e922c6d2d7092aa9ed13e059ebac1c",
- "notes": "v8.48：行商（跑货）商品列表观感优化。货架行收成单行、行高降低，同屏不滚动多放几行；毛利横条改为 34×2 短细窄条；选中商品行四周 2px 金框高亮；右栏详情顶部新增 64×64 商品图像槽位（单品像素图素材未就位前以商品名首字占位，补齐后自动显示）；比价明细整体缩小调淡、行距收紧。未改既有成交规则/数值/存档边界，老档照常进。回归 Smoke/LocCover/LocFmt/Flow/SideGate/EventTreeAudit/ResAudit/CardAudit/EventAudit/LifeFlow/NewsFlow/MilestoneFlow/CharityEv/SaveCompat/FpCheck 全绿，指纹 SR848-329887。解压覆盖旧目录，存档与进度保留。"
+ "version": "8.49",
+ "stamp": "20261220T12",
+ "url": "https://aka.doubaocdn.com/s/uWNNUJEcIY",
+ "size": 414473611,
+ "sha256": "a6935cea75f11a7633299dd9142c2f68e75fcb5b61460a9c9722fa244ef3f1e5",
+ "notes": "v8.49：理财·产业页点公司行「经营」后，董事会功能界面紧跟这家公司就地展开并自动滚入右栏视口，不再钉到持仓列表顶部需要往上翻；收起、退出、四种人事/战略动作与既有数值口径未动，老档照常进。回归 Smoke/LocCover/LocFmt/Flow/SideGate/EventTreeAudit/ResAudit/CardAudit/EventAudit/LifeFlow/NewsFlow/MilestoneFlow/CharityEv/SaveCompat/FpCheck 全绿，指纹 SR849-E5E435。解压覆盖旧目录，存档与进度保留。"
 }
