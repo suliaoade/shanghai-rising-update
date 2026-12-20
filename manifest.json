@@ -1,8 +1,8 @@
 {
- "version": "8.54",
- "stamp": "20261220T22",
- "url": "https://aka.doubaocdn.com/s/rU9PU0hgwU",
- "size": 414749379,
- "sha256": "8baae642f9ff65bb16f9b8deaef0a2641be019678c6c7204ac8706bf78a97411",
- "notes": "v8.54：收货单（倒爷任务）回报上调到比全城最高市价高 28–34%；结识老西门倒爷、新客站黄牛、虬江路修表匠三位倒爷并积累交情，私下可带紧俏货入库，走私车也能走老渠道隐秘出手、不抬风头不触发警察税务警觉。人脉册新增「倒爷」分组。存档结构未改动。回归 Smoke/LocCover/LocFmt/Flow/LifeFlow/NewsFlow/MilestoneFlow/CharityEv/EventTreeAudit/CardAudit/EventAudit/SaveCompat/FpCheck 全绿，指纹 SR854-66DD10。解压覆盖旧目录，存档与进度保留。"
+ "version": "8.55",
+ "stamp": "20261220T23",
+ "url": "https://aka.doubaocdn.com/s/CPVUFcLEhJ",
+ "size": 415513789,
+ "sha256": "0bb5681d1f6abb9dcfa6051b2b303746e52fd635239424049e7726492078b274",
+ "notes": "v8.55：仓库新增扩容，每笔付 5 万现金加 30 格仓位，仓容封顶 900 格，可在钱庄/仓库页与渠道升级并排操作；扩容次数随存档保存、读档还原，不影响既有渠道等级与月租。走私汽车限购核查为非 BUG：单车占 20 格、进价约 1.8 万，进货数量按现金与仓位自动计算，仓位或现金充足后可多辆。多语补齐扩容词条。回归 Smoke/LocCover/LocFmt/Flow/EventTreeAudit/CardAudit/EventAudit/LifeFlow/NewsFlow/MilestoneFlow/CharityEv/SaveCompat/FpCheck 全绿，指纹 SR855-53936C。解压覆盖旧目录，存档与进度保留。"
 }
