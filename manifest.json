@@ -1,8 +1,8 @@
 {
- "version": "8.52",
+ "version": "8.53",
  "stamp": "20261220T21",
- "url": "https://aka.doubaocdn.com/s/kXkJCMuEAb",
- "size": 415360795,
- "sha256": "42439ed4a9c7f97f1fd8baa6e16a83aa480857d4aa8e60720f3929d2573ba1f1",
- "notes": "v8.52：作者形象头像按参考猴子形象重绘——浅米圆脸、大眼温和，保留海蓝鸭舌帽、热带印花沙滩衬衫、白背心与领口小墨镜；关于页大头像与开局 HUD 便条小头像同步替换。仅替换头像素材，玩法、数值与存档结构未改动。回归 Smoke/LocCover/LocFmt/Flow/EventTreeAudit/ResAudit/CardAudit/EventAudit/LifeFlow/NewsFlow/MilestoneFlow/CharityEv/SaveCompat/FpCheck 全绿，指纹 SR852-4EAE7F。解压覆盖旧目录，存档与进度保留。"
+ "url": "https://aka.doubaocdn.com/s/mKVRNN6Zho",
+ "size": 415504931,
+ "sha256": "b6f6dda6d120b0cebc48b2284fcb59bd70c10704e23db4a373cf7559a31c42d0",
+ "notes": "v8.53：行商面板视觉收口——商品选中框收细为 1px 淡金描边 + 低透明底，不再粗框压行；右栏补齐 13 件商品像素画图标；比价明细入口与文字进一步弱化；登录界面常驻「检查更新」按钮，可手动查询新版。玩法、数值与存档结构未改动。回归 Smoke/LocCover/LocFmt/Flow/EventTreeAudit/ResAudit/CardAudit/EventAudit/LifeFlow/NewsFlow/MilestoneFlow/CharityEv/SaveCompat/FpCheck 全绿，指纹 SR853-AECC48。解压覆盖旧目录，存档与进度保留。"
 }
