@@ -1,8 +1,8 @@
 {
- "version": "8.50",
- "stamp": "20261220T13",
- "url": "https://aka.doubaocdn.com/s/9GJv2uAPNz",
- "size": 414485954,
- "sha256": "add048b1e22f5d41b49d7f5ff0311dbe430377d4596b80d7c4fef08c92e90b3c",
- "notes": "v8.50：关于页作者形象由原先偏黑猩猩的画像改为清秀可爱的拟人猴子形象——浅暖棕短毛、窄吻、圆耳、大眼，保留海蓝鸭舌帽、热带印花沙滩衬衫、白背心与领口小墨镜；仅替换作者形象素材，玩法与数值口径未动，老档照常进。回归 Smoke/LocCover/LocFmt/Flow/SideGate/EventTreeAudit/ResAudit/CardAudit/EventAudit/LifeFlow/NewsFlow/MilestoneFlow/CharityEv/SaveCompat/FpCheck 全绿，指纹 SR850-2420D8。解压覆盖旧目录，存档与进度保留。"
+ "version": "8.51",
+ "stamp": "20261220T14",
+ "url": "https://aka.doubaocdn.com/s/cyn1VUizNF",
+ "size": 414489594,
+ "sha256": "cc6a930c35e5662fe54747e0b39a7c6701597bcb53d480ce4cea02f91e1eea3a",
+ "notes": "v8.51：开局身份选择界面新增姓名输入，可手填或点「换个随机名」随机生成；成绩以这个名字在排行榜显示，名字跨周目保留并随现有通道静默回传。旧档榜单无名字时回退到「出身 · 称号」显示。回归 Smoke/LocCover/LocFmt/Flow/SideGate/EventTreeAudit/ResAudit/CardAudit/EventAudit/LifeFlow/NewsFlow/MilestoneFlow/CharityEv/SaveCompat/FpCheck 全绿，指纹 SR851-1CEF8A。解压覆盖旧目录，存档与进度保留。"
 }
