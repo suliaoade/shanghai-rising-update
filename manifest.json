@@ -1,8 +1,8 @@
 {
- "version": "8.58",
- "stamp": "20261222T07",
- "url": "https://aka.doubaocdn.com/s/N952jHbIVq",
- "size": 417014505,
- "sha256": "8b6e2d814949f66468ccfb1305076ff5744b69ae4933ba3626ff3f111a45c0e9",
- "notes": "v8.58：漫画家支线事件改版，标题改为「落魄的漫画家」，正文改为他坐了两天长途火车赶到上海、眼睛熬得通红，插图换成落魄漫画家形象（旧毛衣外套、摊着分镜原稿、行李袋、昏黄台灯），四选项与收益口径不变，八语词条补齐；人脉归类修正，周德明（苏北小药厂车间主任，男性）由情缘组「说不清」改归「商界」，不再触发未成年情缘闸，专属药厂合作分成链不受影响。回归 AnimeChain/ContactsSync/SideIntro/CharmFlow/Smoke/EventAudit/EventTreeAudit/LocCover/LocFmt/SideGate/ResAudit/CardAudit/LifeFlow/SaveCompat/FpCheck 全绿，指纹 SR858-C8B73B。解压覆盖旧目录，存档与进度保留。"
+ "version": "8.59",
+ "stamp": "20261222T12",
+ "url": "https://aka.doubaocdn.com/s/QPkeruvFe6",
+ "size": 417014526,
+ "sha256": "5d5177688cfd97492777e18859deedb92d79e9950deee7e4210966002df2ec9d",
+ "notes": "v8.59：主界面底栏补回「账本」按钮，账本（流水、欠款、报税）原只藏在顶栏金额条点击里，新主界面找不到入口导致税交不了；现在底栏常驻账本按钮，点开即可查看经营流水、欠款与报税，报税入口在账本页头，待报税时描金提示；住院期间该按钮随其余底栏一并锁定，不绕过住院闸，九语词条补齐、未占数字快捷键。回归 Smoke/Flow/LocCover/LocFmt/LifeFlow/NewsFlow/MilestoneFlow/CharityEv/SaveCompat/FpCheck/EventTreeAudit/CardAudit/EventAudit/NavFlow/CoachFlow/TaxFlow 全绿，指纹 SR859-D6B566。解压覆盖旧目录，存档与进度保留。"
 }
