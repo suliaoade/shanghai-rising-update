@@ -1,8 +1,8 @@
 {
- "version": "8.56",
- "stamp": "20261222T05",
- "url": "https://aka.doubaocdn.com/s/D0IqV5DEa0",
- "size": 415621832,
- "sha256": "a68bef10f6b3d887516edcd164d268d1f764d2b0637252f41baef7ea2d093af2",
- "notes": "v8.56：新增「摆摊」小资本赚钱项目（6 处上海地段：南京东路/陆家嘴/人民广场/滨江公园/世纪广场/博物馆门口；13 样商品；数量步进；随身格默认 12 格、可花钱扩容、封顶 3 倍；未售商品当日折价清仓并入收入；右侧新闻栏播报天气/旅行团/学校团体/商圈活动并给针对性提示；随机事件含游客团走量、城管没收、混混勒索）。新增商K事件「一掷千金」，可结识顶级美女妲姬，好感更难维护、消费与对钱的胃口更高。按 v2 优化方案收口：理财六卡空态/资产堆叠条/生意标签，人生社会格不裁切，报纸行情表去重复前缀，结局三栏均分，人脉吃饭金底主按钮。回归 37 项全绿，指纹 SR856-E107C7。解压覆盖旧目录，存档与进度保留。"
+ "version": "8.57",
+ "stamp": "20261222T06",
+ "url": "https://aka.doubaocdn.com/s/nznCB6dBSc",
+ "size": 415693005,
+ "sha256": "90a26b88a452797402c19a5b6a9b29c55babb0be52c72968f4c55ebf4ae6dfea",
+ "notes": "v8.57：修复摆摊备货态与月结单右侧内容被窗口裁切；补齐多语言漏译，收敛非中文界面露中文、中文界面混英文，词典键数齐平，LocCover/LocFmt/LocLeak（漏译 0）全绿；商K情感线新增三位女性——琳达（真名王美玲）、露西（真名李春红）、小玫（真名王小美），随机事件「包厢里的几位姑娘」可结识，约会/说清楚/送礼按各自档位计费并配专属台词。回归 Smoke/Flow/LifeFlow/MarriageFlow/CharityEv/NewsFlow/MilestoneFlow/BrokerFit/HouseGuide/MapGuide/DevCost/DevBatch/InvestFlow/InvestFlow5/InvestView/TradeGuard/SellAllFlow/StallCost/SettleView/SettleStep/SettleCurve/ResaleGuide/ResaleClose/SaveCompat/FpCheck 全绿，指纹 SR857-5753DD。解压覆盖旧目录，存档与进度保留。"
 }
