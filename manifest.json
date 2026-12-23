@@ -1,8 +1,8 @@
 {
- "version": "8.61",
- "stamp": "20261223T15",
- "url": "https://aka.doubaocdn.com/s/39GaMecrDH",
- "size": 433196826,
- "sha256": "06104664ecb1ed725e9979eabb413e2f5aede7cfb8381fdbe42d243c52b57be1",
- "notes": "v8.61：收口股市入口与金主人脉反馈，并行商收摊、产业语录、月结换行、风险提示、家庭事件重复等一致性问题。开过仓交易过的玩家卖光持仓、净资产回落不再被锁回营业部（未成年仍需监护人签字，高中档兜里够一手即可开户）；借金主立约后金主自动进入人脉册，详情显示欠款金额、到期/逾期月数，主动还款入口在账本页；行商收摊流程与按钮态统一，产业入股老板按亲疏给专属语录，月结待办多行换行不再被吃掉，行情风险时点补叹号提示，家庭事件重复触发收口。回归 Smoke/LocCover/LocFmt/Flow/SideGate/EventTreeAudit/ResAudit/CardAudit/EventAudit/LifeFlow/NewsFlow/MilestoneFlow/CharityEv/SaveCompat/FpCheck/ContactsSync/FinFlow/InvestFlow 全绿，指纹 SR861-D9ED91。解压覆盖旧目录，存档与进度保留。"
+ "version": "8.62",
+ "stamp": "20261223T18",
+ "url": "https://aka.doubaocdn.com/s/r9TUAaOP9A",
+ "size": 432441502,
+ "sha256": "816461bc79e15c1e0d9a52f904f38d9b9b9a6084bd2a7d6baa164d61a00ddd7a",
+ "notes": "v8.62：在上一版一致性收口基础上继续精修全局进度条与导航观感，并修掉诱惑/投资分支前置条件漏判、月结单横向溢出与报纸行情表排版细节。全局状态/关系/毛利等进度条再次收细、去掉粗重轨道，细亮色填充贴合旧报纸版面；底栏十一枚导航补齐像素小图标；引导浮层与新手提示重叠去重，不再多条引导同时压屏；诱惑、投资等分支链前置条件漏判修复，条件不满足时不再误入；月结待办多行换行下沿不再贴底，汉语环境整页横向不再溢出；报纸本期行情表现价/今日列排版与分隔线收口，低分辨率小字不再被横线压住。回归 Smoke/LocCover/LocFmt/Flow/SideGate/EventTreeAudit/ResAudit/CardAudit/EventAudit/LifeFlow/NewsFlow/MilestoneFlow/CharityEv/SaveCompat/FpCheck 全绿，指纹 SR862-76D307。解压覆盖旧目录，存档与进度保留。"
 }
