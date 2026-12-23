@@ -1,8 +1,8 @@
 {
- "version": "8.60",
- "stamp": "20261223T12",
- "url": "https://aka.doubaocdn.com/s/Oi60f9F4nL",
- "size": 432433274,
- "sha256": "563cb58b3deba089f2e6f734ac0473a2aed8e6d1e824de981d01667ecd1efd3a",
- "notes": "v8.60：按参考效果图把十三屏界面逐项细调收口，补齐商K四角色立绘并修掉报纸行情表列裁切。新手局主界面背景锚定临街店铺（暖光玻璃门、伏案人物、门外自行车），退出新手局后恢复处境轮播；报纸本期行情表表头「新闻影响」/ 名称 / 现价 / 今日四列重新定宽，不再被右缘裁切，名称、现价与涨幅对齐；妲姬、琳达、露西、小玫补齐竖版头像与三段阶段横版入库；主界面、理财、房产、营业部、行商、产业、开发、地图、人脉、人生、报纸、月结、结局共十三屏对齐布局、按钮大小、条目与间距。回归 Smoke/LocCover/LocFmt/Flow/SideGate/EventTreeAudit/ResAudit/CardAudit/EventAudit/LifeFlow/NewsFlow/MilestoneFlow/CharityEv/SaveCompat/FpCheck 全绿，指纹 SR860-13A787。解压覆盖旧目录，存档与进度保留。"
+ "version": "8.61",
+ "stamp": "20261223T15",
+ "url": "https://aka.doubaocdn.com/s/39GaMecrDH",
+ "size": 433196826,
+ "sha256": "06104664ecb1ed725e9979eabb413e2f5aede7cfb8381fdbe42d243c52b57be1",
+ "notes": "v8.61：收口股市入口与金主人脉反馈，并行商收摊、产业语录、月结换行、风险提示、家庭事件重复等一致性问题。开过仓交易过的玩家卖光持仓、净资产回落不再被锁回营业部（未成年仍需监护人签字，高中档兜里够一手即可开户）；借金主立约后金主自动进入人脉册，详情显示欠款金额、到期/逾期月数，主动还款入口在账本页；行商收摊流程与按钮态统一，产业入股老板按亲疏给专属语录，月结待办多行换行不再被吃掉，行情风险时点补叹号提示，家庭事件重复触发收口。回归 Smoke/LocCover/LocFmt/Flow/SideGate/EventTreeAudit/ResAudit/CardAudit/EventAudit/LifeFlow/NewsFlow/MilestoneFlow/CharityEv/SaveCompat/FpCheck/ContactsSync/FinFlow/InvestFlow 全绿，指纹 SR861-D9ED91。解压覆盖旧目录，存档与进度保留。"
 }
