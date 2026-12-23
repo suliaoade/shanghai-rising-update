@@ -1,8 +1,8 @@
 {
- "version": "8.62",
+ "version": "8.63",
  "stamp": "20261223T18",
- "url": "https://aka.doubaocdn.com/s/r9TUAaOP9A",
- "size": 432441502,
- "sha256": "816461bc79e15c1e0d9a52f904f38d9b9b9a6084bd2a7d6baa164d61a00ddd7a",
- "notes": "v8.62：在上一版一致性收口基础上继续精修全局进度条与导航观感，并修掉诱惑/投资分支前置条件漏判、月结单横向溢出与报纸行情表排版细节。全局状态/关系/毛利等进度条再次收细、去掉粗重轨道，细亮色填充贴合旧报纸版面；底栏十一枚导航补齐像素小图标；引导浮层与新手提示重叠去重，不再多条引导同时压屏；诱惑、投资等分支链前置条件漏判修复，条件不满足时不再误入；月结待办多行换行下沿不再贴底，汉语环境整页横向不再溢出；报纸本期行情表现价/今日列排版与分隔线收口，低分辨率小字不再被横线压住。回归 Smoke/LocCover/LocFmt/Flow/SideGate/EventTreeAudit/ResAudit/CardAudit/EventAudit/LifeFlow/NewsFlow/MilestoneFlow/CharityEv/SaveCompat/FpCheck 全绿，指纹 SR862-76D307。解压覆盖旧目录，存档与进度保留。"
+ "url": "https://aka.doubaocdn.com/s/85oBkIinQW",
+ "size": 433204042,
+ "sha256": "6368f82995255f77924e56c5ffc5cb14c6bea972920381d16bbddc125b21d4d9",
+ "notes": "v8.63：延续汉语环境界面精修，收口三处在多轮复核中暴露的纵向溢出。月结单外留白、账页内边距、净赚卡与段间距收紧，资产滚动首屏行数下调，极端账下底部「收下，进第 N 月」按钮不再被画面下沿裁掉；人生屏商会行品牌名并入同行文本整段折行，去掉竖排截断，名额/合同行不再被压窄；行商买卖页正文区最小高封顶，左栏市场列与右栏下单区内容再长也只在各自竖滑条内滚动，面板不再压出画布，买入钮与底部回执条完整可见，卖出钮在右栏滚区可达。回归 Smoke/LocCover/LocFmt/Flow/SideGate/EventTreeAudit/ResAudit/CardAudit/EventAudit/LifeFlow/NewsFlow/MilestoneFlow/CharityEv/SaveCompat/FpCheck 全绿，指纹 SR863-950B08。解压覆盖旧目录，存档与进度保留。"
 }
