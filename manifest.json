@@ -1,8 +1,8 @@
 {
- "version": "8.59",
- "stamp": "20261222T12",
- "url": "https://aka.doubaocdn.com/s/QPkeruvFe6",
- "size": 417014526,
- "sha256": "5d5177688cfd97492777e18859deedb92d79e9950deee7e4210966002df2ec9d",
- "notes": "v8.59：主界面底栏补回「账本」按钮，账本（流水、欠款、报税）原只藏在顶栏金额条点击里，新主界面找不到入口导致税交不了；现在底栏常驻账本按钮，点开即可查看经营流水、欠款与报税，报税入口在账本页头，待报税时描金提示；住院期间该按钮随其余底栏一并锁定，不绕过住院闸，九语词条补齐、未占数字快捷键。回归 Smoke/Flow/LocCover/LocFmt/LifeFlow/NewsFlow/MilestoneFlow/CharityEv/SaveCompat/FpCheck/EventTreeAudit/CardAudit/EventAudit/NavFlow/CoachFlow/TaxFlow 全绿，指纹 SR859-D6B566。解压覆盖旧目录，存档与进度保留。"
+ "version": "8.60",
+ "stamp": "20261223T12",
+ "url": "https://aka.doubaocdn.com/s/Oi60f9F4nL",
+ "size": 432433274,
+ "sha256": "563cb58b3deba089f2e6f734ac0473a2aed8e6d1e824de981d01667ecd1efd3a",
+ "notes": "v8.60：按参考效果图把十三屏界面逐项细调收口，补齐商K四角色立绘并修掉报纸行情表列裁切。新手局主界面背景锚定临街店铺（暖光玻璃门、伏案人物、门外自行车），退出新手局后恢复处境轮播；报纸本期行情表表头「新闻影响」/ 名称 / 现价 / 今日四列重新定宽，不再被右缘裁切，名称、现价与涨幅对齐；妲姬、琳达、露西、小玫补齐竖版头像与三段阶段横版入库；主界面、理财、房产、营业部、行商、产业、开发、地图、人脉、人生、报纸、月结、结局共十三屏对齐布局、按钮大小、条目与间距。回归 Smoke/LocCover/LocFmt/Flow/SideGate/EventTreeAudit/ResAudit/CardAudit/EventAudit/LifeFlow/NewsFlow/MilestoneFlow/CharityEv/SaveCompat/FpCheck 全绿，指纹 SR860-13A787。解压覆盖旧目录，存档与进度保留。"
 }
