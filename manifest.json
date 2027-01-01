@@ -1,8 +1,8 @@
 {
-  "version": "8.73",
-  "stamp": "20270101T03",
-  "url": "https://aka.doubaocdn.com/s/PSvwZuuM2F",
-  "size": 357330360,
-  "sha256": "5fca05624a848e3e4f9577db98eb8cf3c1495f01f68c3a0091763eb1d5742356",
-  "notes": "v8.73：修复事件效果未落地——精力(energy)、社会影响力(social)、家庭(family)三项此前被执行器漏掉，相关选项选了不生效，现正确增减；延后贴补类负向支出到期正确扣现金并改用支出语境提示，不再套用回款赖账说法；消除跨事件表 id 撞名（随机表三条吕茶事件改名 LV_R4/R5/R6），避免已播标记互相遮蔽误判。全流程/守卫/事件审计/词典探针全绿，指纹 SR873-786B88。解压覆盖旧目录，存档与进度保留。"
+  "version": "8.74",
+  "stamp": "20270101T04",
+  "url": "https://aka.doubaocdn.com/s/A9UYLUddd3",
+  "size": 357330548,
+  "sha256": "22dd21ae86a855b14d6ae0094b2e0963f0b3e0f6b3e02c67527a0d72edc1f628",
+  "notes": "v8.74：修复主界面左下角新手引导高亮框错位，引导圈正确对准目标按钮；修正 KTV 人生事件标题笔误「水水晶灯」为「水晶灯」，九语词典旧键整体改名、译文保留，繁中同步去多余字；随机事件个别措辞收口。回归 Smoke/Flow/EventTree/Card/Event/Life/News/Milestone/Charity/SaveCompat/LocCover/LocFmt/LocLeak/LocTpl/FpCheck 全绿，中文主线界面无越界，指纹 SR874-E573EC。解压覆盖旧目录，存档与进度保留。"
 }
