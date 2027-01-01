@@ -1,8 +1,8 @@
 {
-  "version": "8.77",
-  "stamp": "20270101T18",
-  "url": "https://aka.doubaocdn.com/s/bZStLFFQoS",
-  "size": 356565507,
-  "sha256": "a73f5ba66da69350369ae674c8df70d496bbcf7a498addbe1ce140ff141eeebb",
-  "notes": "v8.77：跑货收益反馈再提一档——盈利档配笑脸、亏损档配哭脸情绪符号，暴利档天才式夸奖、大亏档我在哪做什么式自嘲，各档评语两句轮换不复读；单笔毛利破个人纪录叠加专属高光播报；八语词典补齐。顺手修复履历统计读取收货单记录时误把字典键当数字累加的脚本报错。回归 Smoke/LocCover/LocFmt/Flow/SideGate/EventTree/ResAudit/Card/Event/Life/News/Milestone/Charity/SaveCompat/FpCheck 全绿，指纹 SR877-C50D38。解压覆盖旧目录，存档与进度保留。"
+  "version": "8.78",
+  "stamp": "20270101T19",
+  "url": "https://aka.doubaocdn.com/s/vbGKSU8jUo",
+  "size": 357349189,
+  "sha256": "a751a8930d9f1168113993a3ef7438467e71d8af38414f05ebed949dc7e2d5e2",
+  "notes": "v8.78：跑货收益提示精简收口——六档评语收短，盈利先报赚了多少再给一句正能量反馈，亏损自嘲一句；暴利/大赚/小赚/小亏/大亏首句带入实际盈亏金额；标签与完整句两句轮换不复读；回执仍单行不挤占版面；八语词典补齐。回归 Smoke/LocCover/LocFmt/Flow/SideGate/EventTree/ResAudit/Card/Event/Life/News/Milestone/Charity/SaveCompat/FpCheck 全绿，指纹 SR878-0763D2。解压覆盖旧目录，存档与进度保留。"
 }
