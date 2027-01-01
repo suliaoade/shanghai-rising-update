@@ -1,8 +1,8 @@
 {
-  "version": "8.76",
-  "stamp": "20270101T14",
-  "url": "https://aka.doubaocdn.com/s/RczY6c8XDh",
-  "size": 357339744,
-  "sha256": "ff12a3e824b310495453e543cc0009e1667e6796451ceb6d951b73dafdd8664c",
-  "notes": "v8.76：跑货卖出回执按盈亏比例分六档——暴利三档 ★★★/★★/★ 绿色高光、保本 ● 中性、亏损两档 ▼/▼▼ 红色提示，标题符号与配色一眼可读；盈利配夸奖高光评语、亏损配自嘲沮丧文案，完整评语挂回执提示、短标签走成交浮字，八语补齐。新增六条行商/摆摊里程碑成就（累计毛利、单笔最佳、出货件数、到访站数、最高熟客等级、收货单交付件数），成就册 131 条、Steam 映射同步。回归 Smoke/LocCover/LocFmt/Flow/SideGate/EventTree/ResAudit/Card/Event/Life/News/Milestone/Charity/SaveCompat/FpCheck 全绿，指纹 SR876-F2F273。解压覆盖旧目录，存档与进度保留。"
+  "version": "8.77",
+  "stamp": "20270101T18",
+  "url": "https://aka.doubaocdn.com/s/bZStLFFQoS",
+  "size": 356565507,
+  "sha256": "a73f5ba66da69350369ae674c8df70d496bbcf7a498addbe1ce140ff141eeebb",
+  "notes": "v8.77：跑货收益反馈再提一档——盈利档配笑脸、亏损档配哭脸情绪符号，暴利档天才式夸奖、大亏档我在哪做什么式自嘲，各档评语两句轮换不复读；单笔毛利破个人纪录叠加专属高光播报；八语词典补齐。顺手修复履历统计读取收货单记录时误把字典键当数字累加的脚本报错。回归 Smoke/LocCover/LocFmt/Flow/SideGate/EventTree/ResAudit/Card/Event/Life/News/Milestone/Charity/SaveCompat/FpCheck 全绿，指纹 SR877-C50D38。解压覆盖旧目录，存档与进度保留。"
 }
