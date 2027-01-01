@@ -1,8 +1,8 @@
 {
-  "version": "8.78",
-  "stamp": "20270101T19",
-  "url": "https://aka.doubaocdn.com/s/vbGKSU8jUo",
-  "size": 357349189,
-  "sha256": "a751a8930d9f1168113993a3ef7438467e71d8af38414f05ebed949dc7e2d5e2",
-  "notes": "v8.78：跑货收益提示精简收口——六档评语收短，盈利先报赚了多少再给一句正能量反馈，亏损自嘲一句；暴利/大赚/小赚/小亏/大亏首句带入实际盈亏金额；标签与完整句两句轮换不复读；回执仍单行不挤占版面；八语词典补齐。回归 Smoke/LocCover/LocFmt/Flow/SideGate/EventTree/ResAudit/Card/Event/Life/News/Milestone/Charity/SaveCompat/FpCheck 全绿，指纹 SR878-0763D2。解压覆盖旧目录，存档与进度保留。"
+  "version": "8.79",
+  "stamp": "20270101T20",
+  "url": "https://aka.doubaocdn.com/s/LwyXyRqvBk",
+  "size": 357356821,
+  "sha256": "00a34164cf0b1f77d1bda51d86db506d77680791ef2e9feb03d76226e736d7e3",
+  "notes": "v8.79：行商成交后弹出居中高光卡片，三态像素脸配大字号盈亏金额、比例、分档标签与一句精简正能量评语；停留约1.8秒自动淡出并回主界面，连赢计数与下趟期待钩子；新手手把手期不弹窗。成就解锁提示追加进度计数已 n/N 并预告最近可拿的下一枚，隐藏成就不剧透。家庭/人脉/产业期待钩子方案已评估记录，低风险项下轮推进，高风险项待立项挂 pending。回归 Smoke/LocCover/LocFmt/Flow/SideGate/EventTree/ResAudit/Card/Event/Life/News/Milestone/Charity/SaveCompat/FpCheck 全绿，指纹 SR879-017ACD。解压覆盖旧目录，存档与进度保留。"
 }
