@@ -1,8 +1,8 @@
 {
-  "version": "8.81",
-  "stamp": "20270102T11",
-  "url": "https://aka.doubaocdn.com/s/f3aUop7upP",
-  "size": 356580501,
-  "sha256": "4bcbdf8bfc67a72cab4aafbd5adbc6f4d63d8ee2da03a41293f19d256859d803",
-  "notes": "v8.81：新增两条家庭/人脉人性考验随机事件（老家来的电话、落难的旧识），逐利/折中/成全三选一；三次为家人与旧情让利后月末结算解锁成就「义薄云天」（声望+8、人情+6、称号留档）。C1 数据与反馈层，未动衰减公式与新玩法。修正落难旧识逐利项现金符号（压价收铺为得利 +1.5 万，不再误扣支出）。回归 Res881/Smoke/LocCover/LocFmt/Flow/EventTree/ResAudit/Card/Event/Life/News/Milestone/Charity/SaveCompat/FpCheck 全绿，指纹 SR881-49A99D。解压覆盖旧目录，存档与进度保留。"
+  "version": "8.82",
+  "stamp": "20270102T12",
+  "url": "https://aka.doubaocdn.com/s/UibdY3kJBR",
+  "size": 357362410,
+  "sha256": "e42aa77b510c8b7b6c7c6858a35dc8a9665c1450497cdad2885f014ec7040f4d",
+  "notes": "v8.82：成就「义薄云天」解锁后换来家风庇佑——没顾上家的自然衰减（和睦/婚姻/亲子）打七折，事件与麻烦造成的硬扣不受影响，不会变成万能护盾；新周目需重走义路线再得，不跨周目白送。结下交情的贵人会在产业有看头时托人捎一句话提醒门路，只递消息不直接送资源，隔几个月一回、不刷屏。回归 Res882/Smoke/LocCover/LocFmt/Flow/Family/Loyal/Venture/SaveCompat/Event/Card/Reputation/CheckAll 全绿，指纹 SR882-9F766D。解压覆盖旧目录，存档与进度保留。"
 }
