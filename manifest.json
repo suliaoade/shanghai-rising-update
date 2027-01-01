@@ -1,8 +1,8 @@
 {
-  "version": "8.74",
-  "stamp": "20270101T04",
-  "url": "https://aka.doubaocdn.com/s/A9UYLUddd3",
-  "size": 357330548,
-  "sha256": "22dd21ae86a855b14d6ae0094b2e0963f0b3e0f6b3e02c67527a0d72edc1f628",
-  "notes": "v8.74：修复主界面左下角新手引导高亮框错位，引导圈正确对准目标按钮；修正 KTV 人生事件标题笔误「水水晶灯」为「水晶灯」，九语词典旧键整体改名、译文保留，繁中同步去多余字；随机事件个别措辞收口。回归 Smoke/Flow/EventTree/Card/Event/Life/News/Milestone/Charity/SaveCompat/LocCover/LocFmt/LocLeak/LocTpl/FpCheck 全绿，中文主线界面无越界，指纹 SR874-E573EC。解压覆盖旧目录，存档与进度保留。"
+  "version": "8.75",
+  "stamp": "20270101T12",
+  "url": "https://aka.doubaocdn.com/s/PSGNFltsOl",
+  "size": 356551648,
+  "sha256": "fd8bd91167846c03ccba5353f8494078fb6b7a2d3ccd4d88539c56fa7569ff8e",
+  "notes": "v8.75：主界面底栏功能按钮排左右贴边，收掉两侧留白；行商/摆摊补 6 条专属里程碑成就（跑货趟数、出货笔数、摆摊趟数、摆摊累计毛利），归入玩法组、可跳转行商，结算后自动判定解锁。回归 Smoke/LocCover/LocFmt/Flow/SideGate/EventTree/ResAudit/Card/Event/Life/News/Milestone/Charity/SaveCompat/FpCheck 全绿，指纹 SR875-628EC8。解压覆盖旧目录，存档与进度保留。"
 }
