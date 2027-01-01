@@ -1,8 +1,8 @@
 {
   "version": "8.81",
-  "stamp": "20270102T10",
-  "url": "https://aka.doubaocdn.com/s/U2kclQyJwL",
-  "size": 356580645,
-  "sha256": "9c19a3f42ef47ca691e2c37e94ada425fcdeb4dff83a16811b4933152ab355e4",
-  "notes": "v8.81：新增两条家庭/人脉人性考验随机事件（老家来的电话、落难的旧识），逐利/折中/成全三选一；三次为家人与旧情让利后月末结算解锁成就「义薄云天」（声望+8、人情+6、称号留档）。C1 数据与反馈层，未动衰减公式与新玩法。回归 Res881/Smoke/LocCover/LocFmt/Flow/EventTree/ResAudit/Card/Event/Life/News/Milestone/Charity/SaveCompat/FpCheck 全绿，指纹 SR881-4A8E12。解压覆盖旧目录，存档与进度保留。"
+  "stamp": "20270102T11",
+  "url": "https://aka.doubaocdn.com/s/f3aUop7upP",
+  "size": 356580501,
+  "sha256": "4bcbdf8bfc67a72cab4aafbd5adbc6f4d63d8ee2da03a41293f19d256859d803",
+  "notes": "v8.81：新增两条家庭/人脉人性考验随机事件（老家来的电话、落难的旧识），逐利/折中/成全三选一；三次为家人与旧情让利后月末结算解锁成就「义薄云天」（声望+8、人情+6、称号留档）。C1 数据与反馈层，未动衰减公式与新玩法。修正落难旧识逐利项现金符号（压价收铺为得利 +1.5 万，不再误扣支出）。回归 Res881/Smoke/LocCover/LocFmt/Flow/EventTree/ResAudit/Card/Event/Life/News/Milestone/Charity/SaveCompat/FpCheck 全绿，指纹 SR881-49A99D。解压覆盖旧目录，存档与进度保留。"
 }
