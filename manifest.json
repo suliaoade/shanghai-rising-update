@@ -1,11 +1,11 @@
 {
-  "version": "8.97",
-  "stamp": "20270103T02",
-  "fingerprint": "SR897-383F57",
-  "url": "https://aka.doubaocdn.com/s/EYoksOENp3",
-  "size": 247312387,
-  "pck": 222764688,
+  "version": "8.98",
+  "stamp": "20270103T03",
+  "fingerprint": "SR898-589BED",
+  "url": "https://aka.doubaocdn.com/s/BV0ROUYwGU",
+  "size": 247313544,
+  "pck": 222764544,
   "exe": 84262912,
-  "sha256": "00b369c48ff819d75af9fbc205b169ab0198c2b85c1dcfb306c135af5af6b858",
-  "notes": "v8.97：结局报纸页纸面分层铺满到画布四边（亮米底 + 旧报纸纹理贴边，去掉外围偏暗纯色纸框）；存档页末段出门开关改为自包含动作按钮——提醒开显示「末段出门先确认」，关显示「末段出门直接去」，不再用抽象开/关与旁注灰标签，回执文案同步改为人话。8 语种词典已补齐。回归 LayoutLeak/EndingFit/SaveProbe 通过，导出 exit=0，指纹 SR897-383F57。解压覆盖旧目录，存档与进度保留。"
+  "sha256": "5CEE0B89A7338547595AA864FAF5A14C7572118704F581442ECAE94138FF0116",
+  "notes": "v8.98：存档页底部功能按钮行向下贴齐画布下沿（与地图/报纸/设置样板一致，去掉下方留白露背景）；清理 EndingPanel 未用纸色常量。回归 CheckAll 91 bad=0、FpCheck、LocLeak=0、SaveProbe、LayoutLeak 基线未新增，导出 exit=0，指纹 SR898-589BED。解压覆盖旧目录，存档与进度保留。"
 }
