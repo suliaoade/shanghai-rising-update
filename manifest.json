@@ -1,11 +1,11 @@
 {
-  "version": "8.93",
-  "stamp": "20270102T21",
-  "fingerprint": "SR893-02CC11",
-  "url": "https://aka.doubaocdn.com/s/pthksMEao8",
-  "size": 246494648,
-  "pck": 222751712,
+  "version": "8.94",
+  "stamp": "20270102T22",
+  "fingerprint": "SR894-70BFA9",
+  "url": "https://aka.doubaocdn.com/s/cAxzl1oB33",
+  "size": 247309497,
+  "pck": 222755280,
   "exe": 84262912,
-  "sha256": "26ca995021a513dc947c791cd2ed5ddd214fa59c250358895bcc695d702d23fd",
-  "notes": "v8.93：完整性审计与低风险收口。全量事件表素材引用/effects 落地键/id 唯一性/flag 条件链/统计项键复核缺口清零；补译代码层遗漏中文到 8 语种词典（11 条译文 + 10 条数字符号同形项）；修正认购证事件把金融眼技能误记进统计项的小问题。未改动结算、服务层与玩法数值。CheckAll(91 bad=0)、PixelAudit、EventAudit、指纹校验全绿，导出 exit=0，指纹 SR893-02CC11。解压覆盖旧目录，存档与进度保留。"
+  "sha256": "27c974c0fb50b21f5f5f88ab5a0c9269aa949817959f1c18307b03c9c23dd339",
+  "notes": "v8.94：补齐 ventures 12 个行业类别在英/法/俄/日/韩/越/印地/繁中 8 语种词典的显示层翻译，产业投资卡行业类别多语环境下不再回退英文/中文；行业类别作为内部匹配键仍保留中文原串，未改动投资逻辑、数值与结算。CheckAll(91 bad=0)、PixelAudit、EventAudit、指纹校验、产业/投资流程探针全绿，导出 exit=0，指纹 SR894-70BFA9。解压覆盖旧目录，存档与进度保留。"
 }
