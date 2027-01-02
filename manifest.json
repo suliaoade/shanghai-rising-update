@@ -2,10 +2,10 @@
   "version": "8.98",
   "stamp": "20270103T03",
   "fingerprint": "SR898-589BED",
-  "url": "https://aka.doubaocdn.com/s/BV0ROUYwGU",
+  "url": "https://aka.doubaocdn.com/s/LP7JFPim2d",
   "size": 247313544,
-  "pck": 222764544,
+  "pck": 222764640,
   "exe": 84262912,
-  "sha256": "5CEE0B89A7338547595AA864FAF5A14C7572118704F581442ECAE94138FF0116",
-  "notes": "v8.98：存档页底部功能按钮行向下贴齐画布下沿（与地图/报纸/设置样板一致，去掉下方留白露背景）；清理 EndingPanel 未用纸色常量。回归 CheckAll 91 bad=0、FpCheck、LocLeak=0、SaveProbe、LayoutLeak 基线未新增，导出 exit=0，指纹 SR898-589BED。解压覆盖旧目录，存档与进度保留。"
+  "sha256": "65E46736892E56CBE0DD60F99CA240F141AE04DC2E6A933DF08D80481BADD867",
+  "notes": "v8.98：存档页底部功能按钮行贴齐画布下沿（参照行动地图底栏，去掉下方留白露背景），按钮压在画布内不越界；清理 EndingPanel 未用纸色常量。回归 CheckAll 91 bad=0、FpCheck、LocLeak=0、SaveProbe OK、PanelSweep save 面板 OK，导出 exit=0，指纹 SR898-589BED。解压覆盖旧目录，存档与进度保留。"
 }
